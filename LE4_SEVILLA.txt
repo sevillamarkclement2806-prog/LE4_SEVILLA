@@ -1,0 +1,53 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+    int first, second, third, fourth=0;
+    float avg, total=0;
+    char name[40];
+    char section[20];
+
+    printf("Enter complete name \n");
+    scanf("%s", name);
+
+    printf("Enter Section: \n");
+    scanf("%s", section);
+    
+    printf("Enter 1st Quarter Grade: \n");
+    scanf("%d", &first);
+    printf("Enter 2nd Quarter Grade: \n");
+    scanf("%d", &second);
+    printf("Enter 3rd Quarter Grade: \n");
+    scanf("%d", &third);
+    printf("Enter 4th Quarter Grade: \n");
+    scanf("%d", &fourth);
+
+    total= first+second+third+fourth;
+    avg=total/4;
+    
+    printf("Student:, %s\n", name);
+    printf("Section:, %s\n", section);
+    printf("General Avergae:, %.2f\n", avg);
+    
+    if(avg>=90){
+        printf("Remarks: Outstanding");
+    }
+    else if(avg>=85){
+        printf("Remark: Very Satisfactory");
+
+    }
+    else if(avg>=80){
+        printf("Remark: Satisfactory");
+
+    }
+    else if(avg>=75){
+        printf("Remark: Fair");
+
+    }
+    else {
+        printf("Remark: Failed");
+    }
+    return 0;
+
+
+}
